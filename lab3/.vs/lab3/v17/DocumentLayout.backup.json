@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{48F4363E-4F03-41A1-B94D-4C622D792113}|lab3\\PP03.csproj|d:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\lab3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48F4363E-4F03-41A1-B94D-4C622D792113}|lab3\\PP03.csproj|solutionrelative:lab3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48F4363E-4F03-41A1-B94D-4C622D792113}|lab3\\PP03.csproj|d:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\lab3\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48F4363E-4F03-41A1-B94D-4C622D792113}|lab3\\PP03.csproj|solutionrelative:lab3\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D8FD8FA-6B46-4D9C-A803-0235672EECE1}|Lec03LibN\\Lec03LibN.csproj|d:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\lec03libn\\lec03blib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D8FD8FA-6B46-4D9C-A803-0235672EECE1}|Lec03LibN\\Lec03LibN.csproj|solutionrelative:lec03libn\\lec03blib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D8FD8FA-6B46-4D9C-A803-0235672EECE1}|Lec03LibN\\Lec03LibN.csproj|d:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\lec03libn\\factorylevel3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D8FD8FA-6B46-4D9C-A803-0235672EECE1}|Lec03LibN\\Lec03LibN.csproj|solutionrelative:lec03libn\\factorylevel3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D8FD8FA-6B46-4D9C-A803-0235672EECE1}|Lec03LibN\\Lec03LibN.csproj|d:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\lec03libn\\factorylevel2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D8FD8FA-6B46-4D9C-A803-0235672EECE1}|Lec03LibN\\Lec03LibN.csproj|solutionrelative:lec03libn\\factorylevel2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D8FD8FA-6B46-4D9C-A803-0235672EECE1}|Lec03LibN\\Lec03LibN.csproj|d:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\lec03libn\\factorylevel1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D8FD8FA-6B46-4D9C-A803-0235672EECE1}|Lec03LibN\\Lec03LibN.csproj|solutionrelative:lec03libn\\factorylevel1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D8FD8FA-6B46-4D9C-A803-0235672EECE1}|Lec03LibN\\Lec03LibN.csproj|d:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\lec03libn\\bonuses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D8FD8FA-6B46-4D9C-A803-0235672EECE1}|Lec03LibN\\Lec03LibN.csproj|solutionrelative:lec03libn\\bonuses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\lab3\\Employee.cs",
+              "RelativeDocumentMoniker": "lab3\\Employee.cs",
+              "ToolTip": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\lab3\\Employee.cs",
+              "RelativeToolTip": "lab3\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T08:33:22.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lec03BLib.cs",
+              "DocumentMoniker": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\Lec03LibN\\Lec03BLib.cs",
+              "RelativeDocumentMoniker": "Lec03LibN\\Lec03BLib.cs",
+              "ToolTip": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\Lec03LibN\\Lec03BLib.cs",
+              "RelativeToolTip": "Lec03LibN\\Lec03BLib.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:43:08.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FactoryLevel3.cs",
+              "DocumentMoniker": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\Lec03LibN\\FactoryLevel3.cs",
+              "RelativeDocumentMoniker": "Lec03LibN\\FactoryLevel3.cs",
+              "ToolTip": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\Lec03LibN\\FactoryLevel3.cs",
+              "RelativeToolTip": "Lec03LibN\\FactoryLevel3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:43:07.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FactoryLevel2.cs",
+              "DocumentMoniker": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\Lec03LibN\\FactoryLevel2.cs",
+              "RelativeDocumentMoniker": "Lec03LibN\\FactoryLevel2.cs",
+              "ToolTip": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\Lec03LibN\\FactoryLevel2.cs",
+              "RelativeToolTip": "Lec03LibN\\FactoryLevel2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:43:05.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FactoryLevel1.cs",
+              "DocumentMoniker": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\Lec03LibN\\FactoryLevel1.cs",
+              "RelativeDocumentMoniker": "Lec03LibN\\FactoryLevel1.cs",
+              "ToolTip": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\Lec03LibN\\FactoryLevel1.cs",
+              "RelativeToolTip": "Lec03LibN\\FactoryLevel1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:43:04.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\lab3\\Program.cs",
+              "RelativeDocumentMoniker": "lab3\\Program.cs",
+              "ToolTip": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\lab3\\Program.cs",
+              "RelativeToolTip": "lab3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:32:05.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Bonuses.cs",
+              "DocumentMoniker": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\Lec03LibN\\Bonuses.cs",
+              "RelativeDocumentMoniker": "Lec03LibN\\Bonuses.cs",
+              "ToolTip": "D:\\\u043B\u0430\u0431\u044B\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043B\u0430\u0431\u043A\u0438_\u043C\u043E\u0438\\lab3\\Lec03LibN\\Bonuses.cs",
+              "RelativeToolTip": "Lec03LibN\\Bonuses.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T09:36:05.871Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

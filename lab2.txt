@@ -1,0 +1,117 @@
+// реализация методов интерфейса
+private readonly List<JobVacancy> _vacancies = new();
+private readonly List<Employee> _employees = new();
+private readonly List<JobTitle> _titles = new();
+private int _nextVacancyId = 1;
+private int _nextEmployeeId = 1;
+private int _nextTitleId = 1;
+
+public List<JobVacancy> getJobVacancies() => new(_vacancies);
+public List<Employee> getEmployees() => new(_employees);
+public List<JobTitle> GetJobTitles() => new(_titles);
+
+public string printJobVacancies()
+{
+    if (_vacancies.Count == 0)
+        return "Вакансий нет.";
+
+    string result = "";
+    foreach (var v in _vacancies)
+    {
+        string status = v.IsOpen ? "ОТКРЫТА" : "ЗАКРЫТА";
+        string title = v.Title?.Name ?? "(без названия)";
+        string desc = v.Description ?? ""; 
+
+        result += $"[{v.Id}] {status} — {title} — {desc}\n";
+    }
+    return result ;
+}
+
+public int addJobTitle(JobTitle jobTitle)
+{
+    var withId = jobTitle with { Id = _nextTitleId++ }; 
+                                                       
+                                                        
+    _titles.Add(withId);
+    return withId.Id;
+}
+
+public bool delJobTitle(int id)
+{
+    foreach (var v in _vacancies)
+    {
+        if (v.Title.Id == id)
+            return false;
+    }
+
+    foreach (var e in _employees)
+    {
+        if (e.Title.Id == id)
+            return false;
+    }
+
+    JobTitle toRemove = null;
+    foreach (var t in _titles)
+    {
+        if (t.Id == id)
+        {
+            toRemove = t;
+            break;
+        }
+    }
+
+    if (toRemove != null)
+    {
+        _titles.Remove(toRemove);
+        return true;
+    }
+
+    return false;
+
+}
+
+public int openJobVacancy(JobVacancy jobVacancy)
+{
+    var title = _titles.Find(t => t.Id == jobVacancy.Title.Id)
+        ?? throw new ArgumentException("Должность не существует.");
+    var v = new JobVacancy
+    {
+        Id = _nextVacancyId++,
+        Title = title,
+        IsOpen = true,
+        Description = jobVacancy.Description
+    };
+    _vacancies.Add(v);
+    return v.Id;
+}
+
+public bool closeJobVacancy(int id)
+{
+    var v = _vacancies.Find(x => x.Id == id);
+    if (v is null) return false;
+    v.IsOpen = false;
+    return true;
+}
+
+public Employee recruit(JobVacancy jobVacancy, Person person)
+{
+    var v = _vacancies.Find(x => x.Id == jobVacancy.Id);
+    if (v is null || !v.IsOpen)
+        throw new InvalidOperationException("Вакансия не найдена или закрыта.");
+
+    var emp = new Employee
+    {
+        Id = _nextEmployeeId++,
+        Person = person,
+        Title = v.Title,
+        HiredAt = DateTime.UtcNow
+    };
+    _employees.Add(emp);
+    v.IsOpen = false; 
+    return emp;
+}
+
+public bool dismiss(int id, Reason reason)
+{
+    return _employees.RemoveAll(e => e.Id == id) > 0;
+}

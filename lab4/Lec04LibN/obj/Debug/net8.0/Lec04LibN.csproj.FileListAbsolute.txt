@@ -1,0 +1,11 @@
+D:\лабы\2 курс\пп\лабки_мои\lab4\Lec04LibN\bin\Debug\net8.0\Lec04LibN.deps.json
+D:\лабы\2 курс\пп\лабки_мои\lab4\Lec04LibN\bin\Debug\net8.0\Lec04LibN.dll
+D:\лабы\2 курс\пп\лабки_мои\lab4\Lec04LibN\bin\Debug\net8.0\Lec04LibN.pdb
+D:\лабы\2 курс\пп\лабки_мои\lab4\Lec04LibN\obj\Debug\net8.0\Lec04LibN.GeneratedMSBuildEditorConfig.editorconfig
+D:\лабы\2 курс\пп\лабки_мои\lab4\Lec04LibN\obj\Debug\net8.0\Lec04LibN.AssemblyInfoInputs.cache
+D:\лабы\2 курс\пп\лабки_мои\lab4\Lec04LibN\obj\Debug\net8.0\Lec04LibN.AssemblyInfo.cs
+D:\лабы\2 курс\пп\лабки_мои\lab4\Lec04LibN\obj\Debug\net8.0\Lec04LibN.csproj.CoreCompileInputs.cache
+D:\лабы\2 курс\пп\лабки_мои\lab4\Lec04LibN\obj\Debug\net8.0\Lec04LibN.dll
+D:\лабы\2 курс\пп\лабки_мои\lab4\Lec04LibN\obj\Debug\net8.0\refint\Lec04LibN.dll
+D:\лабы\2 курс\пп\лабки_мои\lab4\Lec04LibN\obj\Debug\net8.0\Lec04LibN.pdb
+D:\лабы\2 курс\пп\лабки_мои\lab4\Lec04LibN\obj\Debug\net8.0\ref\Lec04LibN.dll

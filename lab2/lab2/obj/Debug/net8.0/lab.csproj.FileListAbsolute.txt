@@ -1,0 +1,14 @@
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\bin\Debug\net8.0\lab.exe
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\bin\Debug\net8.0\lab.deps.json
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\bin\Debug\net8.0\lab.runtimeconfig.json
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\bin\Debug\net8.0\lab.dll
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\bin\Debug\net8.0\lab.pdb
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\obj\Debug\net8.0\lab.GeneratedMSBuildEditorConfig.editorconfig
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\obj\Debug\net8.0\lab.AssemblyInfoInputs.cache
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\obj\Debug\net8.0\lab.AssemblyInfo.cs
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\obj\Debug\net8.0\lab.csproj.CoreCompileInputs.cache
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\obj\Debug\net8.0\lab.dll
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\obj\Debug\net8.0\refint\lab.dll
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\obj\Debug\net8.0\lab.pdb
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\obj\Debug\net8.0\lab.genruntimeconfig.cache
+D:\лабы\2 курс\пп\лабки_мои\lab2\lab2\obj\Debug\net8.0\ref\lab.dll
